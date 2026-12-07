@@ -1,6 +1,6 @@
 # Documentação
 
-é p documento ou conjunto de documentos **informaçãoes de uso** de um produto/serviço.
+É o documento ou conjunto de documentos **informaçãoes de uso** de um produto/serviço.
 
 ## Tipo de ações
 
