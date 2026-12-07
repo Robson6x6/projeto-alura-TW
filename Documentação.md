@@ -8,5 +8,6 @@
 - Instalar.
 - Customizar.
 - Conhecer/entender.
-- Adicionar
+- Adicionar.
 - Eliminar.
+    - Documentar contribui para construir "fontes de verdade" do produto.
