@@ -1,0 +1,12 @@
+# Documentação
+
+é p documento ou conjunto de documentos **informaçãoes de uso** de um produto/serviço.
+
+## Tipo de ações
+
+- Configurar.
+- Instalar.
+- Customizar.
+- Conhecer/entender.
+- Adicionar
+- Eliminar.
